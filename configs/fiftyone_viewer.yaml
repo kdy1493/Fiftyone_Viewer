@@ -1,0 +1,28 @@
+# FiftyOne Viewer Configuration
+# ===============================
+#
+# 이 파일을 수정하여 시각화할 데이터셋을 설정하세요.
+# 아래 예제를 참고하여 coco 또는 yolo 형식에 맞게 정보를 입력한 후,
+# 이 파일의 경로를 사용하여 스크립트를 실행합니다.
+#
+# 실행 명령어:
+# python scripts/fiftyone_viewer.py --config configs/fiftyone_viewer.yaml
+#
+
+# --- Example: YOLO Dataset ---
+# -----------------------------
+# format: "yolo"
+# dataset_name: "my-yolo-dataset"
+# dataset_dir: "/path/to/your/yolo/dataset"
+# split: "train" # or "val", "test"
+# classes:
+#   - class1
+#   - class2
+#   - class3
+
+# --- Example: COCO Dataset ---
+# -----------------------------
+format: "coco"
+dataset_name: "coco_lp"
+image_path: "data/coco_lp/train"
+labels_path: "data/coco_lp/train/custom_train.json"

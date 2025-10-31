@@ -1,0 +1,93 @@
+{
+  "info": {
+    "year": "",
+    "version": "",
+    "description": "Exported from FiftyOne",
+    "contributor": "",
+    "url": "https://voxel51.com/fiftyone",
+    "date_created": "2021-12-22T11:53:26"
+  },
+  "licenses": [],
+  "categories": [{ "id": 0, "name": "license_plate", "supercategory": null }],
+  "images": [
+    {
+      "id": 21,
+      "file_name": "IMG-20200725-WA0055.jpg",
+      "height": 667,
+      "width": 375,
+      "license": null,
+      "coco_url": null
+    },
+    {
+      "id": 22,
+      "file_name": "IMG-20200725-WA0056.jpg",
+      "height": 667,
+      "width": 375,
+      "license": null,
+      "coco_url": null
+    },
+    {
+      "id": 23,
+      "file_name": "IMG-20200725-WA0057.jpg",
+      "height": 667,
+      "width": 375,
+      "license": null,
+      "coco_url": null
+    },
+    {
+      "id": 24,
+      "file_name": "IMG-20200725-WA0058.jpg",
+      "height": 667,
+      "width": 375,
+      "license": null,
+      "coco_url": null
+    },
+    {
+      "id": 25,
+      "file_name": "IMG-20200725-WA0059.jpg",
+      "height": 667,
+      "width": 375,
+      "license": null,
+      "coco_url": null
+    }
+  ],
+  "annotations": [
+    {
+      "id": 21,
+      "image_id": 21,
+      "category_id": 0,
+      "bbox": [
+        230.99981250000002, 361.99990949999994, 106.000125, 112.99980500000001
+      ],
+      "area": 11977.993454975625
+    },
+    {
+      "id": 22,
+      "image_id": 22,
+      "category_id": 0,
+      "bbox": [34.000125, 434.99972449999996, 132.0, 74.000315],
+      "area": 9768.041580000001
+    },
+    {
+      "id": 23,
+      "image_id": 23,
+      "category_id": 0,
+      "bbox": [14.000062499999997, 317.99992050000003, 136.000125, 56.999819],
+      "area": 7751.982508977375
+    },
+    {
+      "id": 24,
+      "image_id": 24,
+      "category_id": 0,
+      "bbox": [142.000125, 334.00025, 168.0, 75.000148],
+      "area": 12600.024863999999
+    },
+    {
+      "id": 25,
+      "image_id": 25,
+      "category_id": 0,
+      "bbox": [129.0, 359.0000769999999, 117.0, 59.00015200000001],
+      "area": 6903.017784000001
+    }
+  ]
+}
